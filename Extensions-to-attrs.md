@@ -1,11 +1,13 @@
 The following libraries build on `attrs` to provide additional functionality:
 
-* [`bfa`](https://bfa.readthedocs.io/en/latest/) - Builders for attrs
+* [`bfa`](https://bfa.readthedocs.io/en/latest/): Builders for `attrs`
 
-* [`cattrs`](https://github.com/Tinche/cattrs) — for structuring and unstructuring data
+* [`cattrs`](https://github.com/Tinche/cattrs): for structuring and unstructuring data
 
-* [`related`](https://github.com/genomoncology/related) — for creating nested object models that can be serialized to and de-serialized from nested python dictionaries
+* [`prettyprinter`](https://github.com/tommikaikkonen/prettyprinter): an extensible alternative to `pprint` comes with `attrs` support.
 
-* [`serde`](https://github.com/jondot/attrs-serde) — a performant serialization / deserialization extension to and from plain dicts.
+* [`related`](https://github.com/genomoncology/related): for creating nested object models that can be serialized to and de-serialized from nested python dictionaries
 
-* [`valid8`](https://smarie.github.io/python-valid8/) — provides an alternate way to add validation to attributes, supporting various coding styles to define your validation functions and validation exception types/messages
+* [`serde`](https://github.com/jondot/attrs-serde): a performant serialization / deserialization extension to and from plain dicts.
+
+* [`valid8`](https://smarie.github.io/python-valid8/): provides an alternate way to add validation to attributes, supporting various coding styles to define your validation functions and validation exception types/messages
