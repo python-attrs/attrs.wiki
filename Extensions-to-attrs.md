@@ -4,6 +4,8 @@ The following libraries build on `attrs` to provide additional functionality:
 
 * [`cattrs`](https://github.com/Tinche/cattrs): for structuring and unstructuring data
 
+* [`marshmallow-attrs`](https://github.com/adamboche/marshmallow-attrs): Marshmallow serialization for attrs classes.
+
 * [`prettyprinter`](https://github.com/tommikaikkonen/prettyprinter): an extensible alternative to `pprint` comes with `attrs` support.
 
 * [`related`](https://github.com/genomoncology/related): for creating nested object models that can be serialized to and de-serialized from nested python dictionaries
