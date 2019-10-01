@@ -1,4 +1,5 @@
 The following libraries build on `attrs` to provide additional functionality:
+* [`attrs-strict`](https://github.com/bloomberg/attrs-strict): runtime validation for attributes specified in attrs dataclasses based on the `type` field provided. 
 
 * [`bfa`](https://bfa.readthedocs.io/en/latest/): Builders for `attrs`
 
