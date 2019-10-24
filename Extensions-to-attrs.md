@@ -5,6 +5,8 @@ The following libraries build on `attrs` to provide additional functionality:
 
 * [`cattrs`](https://github.com/Tinche/cattrs): for structuring and unstructuring data
 
+* [`clout`](https://github.com/python-clout/clout): Build command-line interfaces with `attrs` classes.
+
 * [`marshmallow-attrs`](https://github.com/adamboche/marshmallow-attrs): Marshmallow serialization for `attrs` classes.
 
 * [`desert`](https://github.com/python-desert/desert): DRY deserialization for dataclasses and attrs classes.
