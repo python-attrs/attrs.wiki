@@ -18,3 +18,5 @@ The following libraries build on `attrs` to provide additional functionality:
 * [`serde`](https://github.com/jondot/attrs-serde): a performant serialization / deserialization extension to and from plain dicts.
 
 * [`valid8`](https://smarie.github.io/python-valid8/): provides an alternate way to add validation to attributes, supporting various coding styles to define your validation functions and validation exception types/messages
+
+* [`yasoo`](https://github.com/drorvinkler/yasoo): Serializes and deserializes `attrs` and `dataclass` objects without relying on type hints.
