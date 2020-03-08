@@ -17,7 +17,7 @@ The following libraries build on `attrs` to provide additional functionality:
 
 * [`serde`](https://github.com/jondot/attrs-serde): a performant serialization / deserialization extension to and from plain dicts.
 
-* [`typecats`](https://github.com/xoeye/typecats): A loosely-related set of extensions to `attrs` & `cattrs` around serialization / deserialization to move `attrs` classes closer to acting structural (rather than nominal) typing.
+* [`typecats`](https://github.com/xoeye/typecats): Make `attrs` classes act more like structural (rather than nominal) typing; built on top of `cattrs`.
 
 * [`valid8`](https://smarie.github.io/python-valid8/): provides an alternate way to add validation to attributes, supporting various coding styles to define your validation functions and validation exception types/messages
 
