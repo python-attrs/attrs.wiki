@@ -22,3 +22,6 @@ The following libraries build on `attrs` to provide additional functionality:
 * [`valid8`](https://smarie.github.io/python-valid8/): provides an alternate way to add validation to attributes, supporting various coding styles to define your validation functions and validation exception types/messages
 
 * [`yasoo`](https://github.com/drorvinkler/yasoo): Serializes and deserializes `attrs` and `dataclass` objects without relying on type hints.
+
+* [`datargs`](https://github.com/roee30/datargs): A paper-thin wrapper around `argparse` that creates type-safe parsers from
+`dataclass` and `attrs` classes.
