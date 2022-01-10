@@ -11,6 +11,7 @@ The following libraries build on `attrs` to provide additional functionality or 
 * [`related`](https://github.com/genomoncology/related): for creating nested object models that can be serialized to and de-serialized from nested python dictionaries
 * [`rich`](https://github.com/willmcgugan/rich) supports pretty-printing of `attrs` classes.
 * [`serde`](https://github.com/jondot/attrs-serde): a performant serialization / deserialization extension to and from plain dicts.
+* [`spock`](https://github.com/fidelity/spock): lightweight typed and stateful parameter configuration library (mainly for ML) that wraps `attrs`
 * [`typecats`](https://github.com/xoeye/typecats): Make `attrs` classes act more like structural (rather than nominal) typing; built on top of `cattrs`.
 * [`valid8`](https://smarie.github.io/python-valid8/): provides an alternate way to add validation to attributes, supporting various coding styles to define your validation functions and validation exception types/messages
 * [`yasoo`](https://github.com/drorvinkler/yasoo): Serializes and deserializes `attrs` and `dataclass` objects without relying on type hints.
