@@ -1,5 +1,6 @@
 The following libraries build on `attrs` to provide additional functionality or have special support for `attrs` classes:
 
+* [`attrs2bin`](https://github.com/fvicent/attrs2bin): Binary serializer for attrs-based classes.
 * [`attrs-strict`](https://github.com/bloomberg/attrs-strict): runtime validation for attributes specified in attrs dataclasses based on the `type` field provided. 
 * [`bfa`](https://bfa.readthedocs.io/en/latest/): Builders for `attrs`
 * [`cattrs`](https://github.com/python-attrs/cattrs): for structuring and unstructuring data
