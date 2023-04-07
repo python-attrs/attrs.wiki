@@ -4,7 +4,6 @@ The following libraries build on `attrs` to provide additional functionality or 
 * [`attrs-strict`](https://github.com/bloomberg/attrs-strict): runtime validation for attributes specified in attrs dataclasses based on the `type` field provided. 
 * [`bfa`](https://bfa.readthedocs.io/en/latest/): Builders for `attrs`
 * [`cattrs`](https://github.com/python-attrs/cattrs): for structuring and unstructuring data
-* [`clout`](https://github.com/python-clout/clout): Build command-line interfaces with `attrs` classes.
 * [`datargs`](https://github.com/roee30/datargs): A paper-thin wrapper around `argparse` that creates type-safe parsers from `dataclass` and `attrs` classes.
 * [`desert`](https://github.com/python-desert/desert): DRY deserialization for dataclasses and attrs classes.
 * [`marshmallow-attrs`](https://github.com/alexboche/marshmallow-attrs): Marshmallow serialization for `attrs` classes.
