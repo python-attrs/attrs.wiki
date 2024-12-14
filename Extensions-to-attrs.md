@@ -6,6 +6,7 @@ The following libraries build on *attrs* to provide additional functionality or 
 * [*cattrs*](https://github.com/python-attrs/cattrs): for structuring and unstructuring data
 * [*datargs*](https://github.com/roee30/datargs): A paper-thin wrapper around `argparse` that creates type-safe parsers from `dataclass` and *attrs* classes.
 * [*desert*](https://github.com/python-desert/desert): DRY deserialization for dataclasses and *attrs* classes.
+* [*inline-snapshot*](https://15r10nk.github.io/inline-snapshot/): create and update inline snapshots in your Python code.
 * [*marshmallow-attrs*](https://github.com/alexboche/marshmallow-attrs): Marshmallow serialization for *attrs* classes.
 * [*msgspec*](https://jcristharif.com/msgspec/): fast serialization and validation library, with builtin support for JSON, MessagePack, YAML, and TOML – and first-class support for *attrs*
 * [*prettyprinter*](https://github.com/tommikaikkonen/prettyprinter): an extensible alternative to `pprint` comes with *attrs* support.
