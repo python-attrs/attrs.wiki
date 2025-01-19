@@ -4,6 +4,7 @@ The following libraries build on *attrs* to provide additional functionality or 
 * [*attrs-strict*](https://github.com/bloomberg/attrs-strict): runtime validation for attributes specified in *attrs* dataclasses based on the `type` field provided. 
 * [*bfa*](https://bfa.readthedocs.io/en/latest/): Builders for *attrs*
 * [*cattrs*](https://github.com/python-attrs/cattrs): for structuring and unstructuring data
+* [*cyclopts*](https://github.com/BrianPugh/cyclopts): for modern, easy-to-use command-line interfaces
 * [*datargs*](https://github.com/roee30/datargs): A paper-thin wrapper around `argparse` that creates type-safe parsers from `dataclass` and *attrs* classes.
 * [*desert*](https://github.com/python-desert/desert): DRY deserialization for dataclasses and *attrs* classes.
 * [*inline-snapshot*](https://15r10nk.github.io/inline-snapshot/): create and update inline snapshots in your Python code.
